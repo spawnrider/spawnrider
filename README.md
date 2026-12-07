@@ -123,78 +123,78 @@ What drives me :
 
 <!-- START_STARS -->
 
-### Backend
-
-| Nom | ⭐ Stars | Langage | Description |
-| --- | ---: | --- | --- |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 502250 | Python | A collective list of free APIs |
-| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 402529 | Python | :books: Freely available programming books |
-| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 379857 | Python | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 267245 | Python | The agent that grows with you |
-| [anthropics/skills](https://github.com/anthropics/skills) | 202736 | Python | Public repository for Agent Skills |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 199131 | Python | Python tool for converting files and office documents to Markdown. |
-| [ollama/ollama](https://github.com/ollama/ollama) | 188636 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188232 | Python | AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters. |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162170 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. |
-| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157039 | Python | Langflow is a powerful tool for building and deploying AI-powered agents and workflows. |
-
 ### Frontend
 
 | Nom | ⭐ Stars | Langage | Description |
 | --- | ---: | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | 484619 | TypeScript | Reverse engineer anything with agents, from app behavior down to native binaries. |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395481 | TypeScript | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  |
-| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373092 | TypeScript | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 313534 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 289210 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
-| [react/react](https://github.com/react/react) | 252981 | JavaScript | The library for web and native user interfaces. |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 230221 | TypeScript | The open source coding agent. |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 212609 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
-| [vuejs/vue](https://github.com/vuejs/vue) | 212567 | TypeScript | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 202175 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [morluto/rea](https://github.com/morluto/rea) | 492401 | TypeScript | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395810 | TypeScript | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  |
+| [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 373460 | TypeScript | Interactive roadmaps, guides and other educational content to help developers grow in their careers. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 318362 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 291913 | TypeScript | DeepSeek Harness: Everything is a Plugin. |
+| [react/react](https://github.com/react/react) | 252501 | JavaScript | The library for web and native user interfaces. |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 231619 | TypeScript | The open source coding agent. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 213413 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [vuejs/vue](https://github.com/vuejs/vue) | 211920 | TypeScript | This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 206547 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
 
 ### Autres
 
 | Nom | ⭐ Stars | Langage | Description |
 | --- | ---: | --- | --- |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 545431 |  | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 341987 |  | A list of Free Software network services and web applications which can be hosted on your own servers |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 336297 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
-| [obra/superpowers](https://github.com/obra/superpowers) | 330636 | Shell | An agentic skills framework & software development methodology that works. |
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 190953 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
-| [flutter/flutter](https://github.com/flutter/flutter) | 181495 | Dart | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
-| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 172267 | Shell | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 159891 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156192 | C | Display and control your Android device |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141582 | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 549038 |  | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | 344108 |  | A list of Free Software network services and web applications which can be hosted on your own servers |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 341904 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [obra/superpowers](https://github.com/obra/superpowers) | 334386 | Shell | An agentic skills framework & software development methodology that works. |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 191207 | Shell | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. |
+| [flutter/flutter](https://github.com/flutter/flutter) | 181667 | Dart | Flutter makes it easy and fast to build beautiful apps for mobile and beyond |
+| [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | 173514 | Shell | A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160473 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | 156806 | C | Display and control your Android device |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | 141887 | C | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows |
+
+### Backend
+
+| Nom | ⭐ Stars | Langage | Description |
+| --- | ---: | --- | --- |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 503493 | Python | A collective list of free APIs |
+| [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | 403419 | Python | :books: Freely available programming books |
+| [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | 379617 | Python | Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 268987 | Python | The agent that grows with you |
+| [anthropics/skills](https://github.com/anthropics/skills) | 205482 | Python | Public repository for Agent Skills |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | 200239 | Python | Python tool for converting files and office documents to Markdown. |
+| [ollama/ollama](https://github.com/ollama/ollama) | 189497 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188337 | Python | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162592 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack. |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 158146 | Python | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store. |
 
 ### Automation
 
 | Nom | ⭐ Stars | Langage | Description |
 | --- | ---: | --- | --- |
-| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 262598 |  | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. |
-| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 71884 | Rust | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs |
-| [dockur/windows](https://github.com/dockur/windows) | 54417 | Shell | Windows inside a Docker container. |
-| [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | 53026 | Shell | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. |
-| [Kong/kong](https://github.com/Kong/kong) | 44433 | Lua | 🦍 The API and AI Gateway |
-| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26648 |  | 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection. |
-| [lensapp/lens](https://github.com/lensapp/lens) | 23244 |  | Lens - The way the world runs Kubernetes |
-| [dockur/macos](https://github.com/dockur/macos) | 21774 | Shell | macOS inside a Docker container. |
-| [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 18385 | Shell | The Elastic stack (ELK) powered by Docker and Compose. |
-| [apache/apisix](https://github.com/apache/apisix) | 17388 | Lua | The Cloud-Native API Gateway and AI Gateway |
+| [trimstray/the-book-of-secret-knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) | 264320 |  | A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more. |
+| [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | 72252 | Rust | Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs |
+| [dockur/windows](https://github.com/dockur/windows) | 54490 | Shell | Windows inside a Docker container. |
+| [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) | 53044 | Shell | Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers. |
+| [Kong/kong](https://github.com/Kong/kong) | 44459 | Lua | 🦍 The API and AI Gateway |
+| [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 26720 |  | 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection. |
+| [lensapp/lens](https://github.com/lensapp/lens) | 23235 |  | Lens - The way the world runs Kubernetes |
+| [dockur/macos](https://github.com/dockur/macos) | 21933 | Shell | macOS inside a Docker container. |
+| [deviantony/docker-elk](https://github.com/deviantony/docker-elk) | 18383 | Shell | The Elastic stack (ELK) powered by Docker and Compose. |
+| [apache/apisix](https://github.com/apache/apisix) | 17409 | Lua | The Cloud-Native API Gateway and AI Gateway |
 
 ### IA
 
 | Nom | ⭐ Stars | Langage | Description |
 | --- | ---: | --- | --- |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80472 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
-| [mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) | 26770 | C++ | DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspberry Pi 4 to high power GPU servers. |
-| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22608 | Rust | YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use. |
-| [roboflow/notebooks](https://github.com/roboflow/notebooks) | 9756 | Jupyter Notebook | A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL. |
-| [pixie-io/pixie](https://github.com/pixie-io/pixie) | 6568 | C++ | Instant Kubernetes-Native Application Observability |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80630 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
+| [mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) | 26764 | C++ | DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspberry Pi 4 to high power GPU servers. |
+| [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe) | 22697 | Rust | YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use. |
+| [roboflow/notebooks](https://github.com/roboflow/notebooks) | 9768 | Jupyter Notebook | A collection of tutorials on state-of-the-art computer vision models and techniques. Explore everything from foundational architectures like ResNet to cutting-edge models like RF-DETR, YOLO11, SAM 3, and Qwen3-VL. |
+| [pixie-io/pixie](https://github.com/pixie-io/pixie) | 6566 | C++ | Instant Kubernetes-Native Application Observability |
 | [dustinvtran/ml-videos](https://github.com/dustinvtran/ml-videos) | 1555 |  | A collection of video resources for machine learning |
 | [tatsuyah/vehicle-detection](https://github.com/tatsuyah/vehicle-detection) | 1146 | Jupyter Notebook | Vehicle detection using machine learning and computer vision techniques for Udacity's Self-Driving Car Engineer Nanodegree. |
-| [davidmigloz/langchain_dart](https://github.com/davidmigloz/langchain_dart) | 686 | Dart | Build LLM-powered Dart/Flutter applications. |
+| [davidmigloz/langchain_dart](https://github.com/davidmigloz/langchain_dart) | 687 | Dart | Build LLM-powered Dart/Flutter applications. |
 
 <!-- END_STARS -->
  
